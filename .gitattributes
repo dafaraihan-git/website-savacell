@@ -1,0 +1,4 @@
+* text=auto
+*.sqlite binary
+*.jpg binary
+*.webp binary
