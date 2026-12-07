@@ -1,0 +1,20 @@
+# Database lokal: dibuat otomatis oleh database/init.php dari schema.sql + seed.sql
+database/sava_cell.sqlite
+database/*.sqlite-journal
+database/*.sqlite-wal
+database/*.sqlite-shm
+
+# Foto produk yang diunggah nanti (3 foto contoh dari seed tetap ikut)
+public/uploads/products/*
+!public/uploads/products/.gitkeep
+!public/uploads/products/prod_6a25552322e69.jpg
+!public/uploads/products/prod_6a2555d552859.webp
+!public/uploads/products/prod_6a25619e37c09.jpg
+
+# Sistem dan editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/*
+!.vscode/tasks.json
